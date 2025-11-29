@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arbri HairCut - Professional Barbershop</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  
+  <header>
+    <div class="header-content">
+      <div class="logo-container">
+        <img src="images/arber.jpg" alt="Arbri HairCut Logo" class="logo">
+      </div>
+      <h1>ARBRI HAIRCUT</h1>
+      <p class="tagline">Precision • Style • Excellence</p>
+      <p class="established">Established 2018</p>
+      
+      <!-- Language Toggle -->
+      <div class="language-toggle">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="sq">SQ</button>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-video-background">
+      <video autoplay muted loop playsinline>
+        <source src="images/vid3.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <h2 data-en="Where Style Meets Precision" data-sq="Ku Stili Takohet Me Precizionin">Where Style Meets Precision</h2>
+      <p data-en="Experience the finest cuts and grooming services in town" data-sq="Përjetoni prerjet më të mira dhe shërbimet e rregullimit në qytet">Experience the finest cuts and grooming services in town</p>
+      <a href="#services" class="cta-button" data-en="Explore Services" data-sq="Eksploro Shërbimet">Explore Services</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="video-background">
+      <video autoplay muted loop playsinline>
+        <source src="images/vid3.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+    <div class="container">
+      <h2 data-en="About Arbri HairCut" data-sq="Rreth Arbri HairCut">About Arbri HairCut</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p data-en="Welcome to Arbri HairCut, where we blend traditional barbering techniques with modern style. Our skilled barbers are dedicated to delivering exceptional cuts, fades, and grooming services that exceed your expectations." data-sq="Mirëseerdhët në Arbri HairCut, ku ne përzim teknikat tradicionale të berberisë me stilin modern. Berberët tanë të aftë janë të dedikuar për të ofruar prerje të jashtëzakonshme, fade dhe shërbime rregullimi që tejkalojnë pritjet tuaja.">Welcome to Arbri HairCut, where we blend traditional barbering techniques with modern style. Our skilled barbers are dedicated to delivering exceptional cuts, fades, and grooming services that exceed your expectations.</p>
+          <p data-en="We pride ourselves on attention to detail, using premium products and maintaining the highest standards of hygiene. Whether you're looking for a classic cut or the latest trend, we've got you covered." data-sq="Ne jemi krenarë për vëmendjen ndaj detajeve, duke përdorur produkte premium dhe duke ruajtur standardet më të larta të higjienës. Pavarësisht nëse po kërkoni një prerje klasike ose trendin më të fundit, ne ju kemi të mbuluar.">We pride ourselves on attention to detail, using premium products and maintaining the highest standards of hygiene. Whether you're looking for a classic cut or the latest trend, we've got you covered.</p>
+        </div>
+        <div class="about-features">
+          <div class="feature">
+            <h3 data-en="✓ Professional" data-sq="✓ Profesional">✓ Professional</h3>
+            <p data-en="Licensed and experienced barbers" data-sq="Berberë të licencuar dhe me përvojë">Licensed and experienced barbers</p>
+          </div>
+          <div class="feature">
+            <h3 data-en="✓ Clean" data-sq="✓ Pastër">✓ Clean</h3>
+            <p data-en="Sterilized tools and fresh environment" data-sq="Mjetet e sterilizuara dhe mjedisi i pastër">Sterilized tools and fresh environment</p>
+          </div>
+          <div class="feature">
+            <h3 data-en="✓ Stylish" data-sq="✓ Elegant">✓ Stylish</h3>
+            <p data-en="Latest trends and classic cuts" data-sq="Trendet më të fundit dhe prerjet klasike">Latest trends and classic cuts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 data-en="Our Services" data-sq="Shërbimet Tona">Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 data-en="Classic Haircut" data-sq="Prerje Klasike">Classic Haircut</h3>
+          <p data-en="Traditional cuts with modern precision" data-sq="Prerje tradicionale me precizion modern">Traditional cuts with modern precision</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 data-en="Fade & Style" data-sq="Fade & Stil">Fade & Style</h3>
+          <p data-en="Contemporary fades and styling" data-sq="Fade bashkëkohor dhe stilizim">Contemporary fades and styling</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 data-en="Beard Trim" data-sq="Rregullim Mjekre">Beard Trim</h3>
+          <p data-en="Professional beard shaping and grooming" data-sq="Formësim profesional i mjekrës dhe rregullim">Professional beard shaping and grooming</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-crown"></i>
+          </div>
+          <h3 data-en="Haircut + Beard" data-sq="Prerje + Mjekër">Haircut + Beard</h3>
+          <p data-en="Complete grooming package" data-sq="Paketë e plotë rregullimi">Complete grooming package</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 data-en="Kids Cut" data-sq="Prerje Fëmijësh">Kids Cut</h3>
+          <p data-en="Specialized cuts for young gentlemen" data-sq="Prerje të specializuara për zotërinjtë e rinj">Specialized cuts for young gentlemen</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-cut"></i>
+          </div>
+          <h3 data-en="Senior Cut" data-sq="Prerje Për Të Moshuarit">Senior Cut</h3>
+          <p data-en="Respectful service for our elders" data-sq="Shërbim respektues për të moshuarit tanë">Respectful service for our elders</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <h2 data-en="Gallery" data-sq="Galeria">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-type="image" data-src="images/ph1.jpg">
+          <img src="images/ph1.jpg" alt="Barbershop Style 1" class="gallery-image">
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-type="image" data-src="images/ph2.jpg">
+          <img src="images/ph2.jpg" alt="Barbershop Style 2" class="gallery-image">
+          <div class="gallery-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-type="video" data-src="images/vid1.mp4">
+          <video class="gallery-video" muted>
+            <source src="images/vid1.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-overlay">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-type="video" data-src="images/vid2.mp4">
+          <video class="gallery-video" muted>
+            <source src="images/vid2.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-overlay">
+            <i class="fas fa-play"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal for Gallery Items -->
+  <div id="gallery-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div class="modal-body">
+        <img id="modal-image" src="" alt="" style="display: none;">
+        <video id="modal-video" controls style="display: none;">
+          <source src="" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <section id="contact">
+    <div class="container">
+      <h2 data-en="Visit Us" data-sq="Na Vizitoni">Visit Us</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <h3>📍 <span data-en="Location" data-sq="Vendndodhja">Location</span></h3>
+            <p>Shetitorja Indrit Cara<br>(Perball Neptun)<br>Kavaje</p>
+          </div>
+          <div class="contact-item">
+            <h3>📞 <span data-en="Phone" data-sq="Telefon">Phone</span></h3>
+            <p><a href="tel:+355 69 304 5661">+355 69 304 5661</a></p>
+          </div>
+          <div class="contact-item">
+            <h3>🕒 <span data-en="Hours" data-sq="Orari">Hours</span></h3>
+            <p data-en="Monday - Friday: 9:00 AM - 7:00 PM<br>Saturday: 8:00 AM - 6:00 PM<br>Sunday: 10:00 AM - 4:00 PM" data-sq="E Hënë - E Premte: 9:00 AM - 7:00 PM<br>E Shtunë: 8:00 AM - 6:00 PM<br>E Dielë: 10:00 AM - 4:00 PM">Monday - Friday: 9:00 AM - 7:00 PM<br>Saturday: 8:00 AM - 6:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+          </div>
+          <div class="contact-item">
+            <h3>🚶 <span data-en="Walk-ins Welcome" data-sq="Mirëpresim Pa Takim">Walk-ins Welcome</span></h3>
+            <p data-en="No appointment necessary<br>First come, first served" data-sq="Nuk është i nevojshëm takim<br>Kush vjen i pari, shërbehet i pari">No appointment necessary<br>First come, first served</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Arbri HairCut</h3>
+          <p data-en="Professional barbering since 2018" data-sq="Berberi profesional që nga 2018">Professional barbering since 2018</p>
+        </div>
+        <div class="footer-section">
+          <h3 data-en="Follow Us" data-sq="Na Ndiqni">Follow Us</h3>
+          <div class="social-links">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3 data-en="Services" data-sq="Shërbimet">Services</h3>
+          <p data-en="Haircuts • Fades • Beard Trims<br>Styling • Grooming" data-sq="Prerje • Fade • Rregullim Mjekre<br>Stilizim • Rregullim">Haircuts • Fades • Beard Trims<br>Styling • Grooming</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Arbri HairCut. <span data-en="All rights reserved." data-sq="Të gjitha të drejtat e rezervuara.">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
